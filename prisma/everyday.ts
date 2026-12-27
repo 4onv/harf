@@ -205,6 +205,7 @@ const PLANS: Record<string, UnitPlan> = {
       { slug: "children-and-grandparents", title: "Children and grandparents", description: "Son, daughter and the older generation.", ids: ["ibn", "ibna", "jadd", "jadda"] },
       { slug: "people", title: "People", description: "Boy, girl, man and child.", ids: ["walad", "bint", "rajul", "tifl"] },
       { slug: "friends-and-family", title: "Friends and family", description: "Friend, family and student.", ids: ["sadiiq", "usra", "taalib"] },
+      { slug: "aunts-and-uncles", title: "Aunts and uncles", description: "Relatives on each side.", ids: ["amm", "khaal", "khaala"] },
     ],
   },
   food: {
@@ -218,6 +219,7 @@ const PLANS: Record<string, UnitPlan> = {
       { slug: "main-dishes", title: "Main dishes", description: "Meat, fish, chicken and rice.", ids: ["lahm", "samak", "dajaaj", "aruzz"] },
       { slug: "pantry", title: "Pantry", description: "Eggs, cheese, butter, honey and oil.", ids: ["bayd", "jubn", "zubda", "asal", "zayt"] },
       { slug: "fruit", title: "Fruit", description: "Apple, banana, orange, dates, grapes and lemon.", ids: ["tuffaah", "mawz", "burtuqaal", "tamr", "inab", "laymuun", "faakiha"] },
+      { slug: "more-produce", title: "More produce", description: "Onion, garlic and fig.", ids: ["basal", "thuum", "tiin"] },
     ],
   },
   questions: {
