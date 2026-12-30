@@ -73,4 +73,10 @@ assert(transliterate("بَ؟") === "ba", "punctuation is dropped");
 assert(transliterate("١٢٣") === "", "arabic digits are dropped");
 assert(transliterate("مُحَمَّد") === "muhammad", "shadda on mim");
 assert(transliterate("بِسْمِ") === "bismi", "sukun between syllables");
+assert(transliterate("اِسْتِقْبَال") === "istiqbaal", "two sukun clusters before long aa");
+assert(transliterate("السُّكَّر") === "assukkar", "sun-letter shadda followed by another doubled consonant");
+assert(transliterate("مُدَرِّسَةٌ") === "mudarrisatun", "kasra with shadda before taa marbuta and tanween");
+// The final marks look alike in both orders. Spell them out to keep the distinction visible.
+assert(transliterate("مُسْتَقِل\u0651\u064C") === "mustaqillun", "shadda before dammatan");
+assert(transliterate("مُسْتَقِل\u064C\u0651") === "mustaqillun", "dammatan before shadda");
 console.log("Review and typing checks passed.");
